@@ -1,1 +1,2 @@
 # srms-student-record-management-system
+This project is a basic student management system written in C. It uses text files to store login credentials and student records, and includes separate menus for admin, staff, and guest users. Each role gets different permissions such as adding, updating, searching, or deleting student details. The program runs in the terminal and is useful for learning file handling, user authentication, and menu-driven design in C.
